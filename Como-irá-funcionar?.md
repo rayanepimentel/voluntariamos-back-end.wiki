@@ -22,4 +22,5 @@ Quando eu estava aprendendo a programar, sentia falta de saber como seria em uma
 O quadro de tarefas é exclusivo para as participantes do projeto.<br>
 O que utilizamos é o "projects" do github. Achei mais prático 😄
 ​
-​
+<br><br>
+![image](https://user-images.githubusercontent.com/37915359/188292489-21ba04a7-8d7b-4cb9-90f9-8e0d999d7bf0.png)
